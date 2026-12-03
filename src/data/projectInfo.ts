@@ -41,6 +41,39 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "continuum",
+    title: "Continuum",
+    description: "A gamified SwiftUI iOS speech therapy app that helps kids practice all 44 English phonemes at home while giving parents clear progress tracking.",
+    fullDescription: "Continuum turns at-home speech therapy into an engaging, kid-friendly routine guided by Broca the Bear. Built with SwiftUI for iPhone and iPad and published on the App Store, the app pairs four interactive pronunciation activities with on-device speech scoring and a dedicated parent dashboard. Developed through Apple and Everyone Can Code's iOS App Startup Accelerator, Continuum keeps children motivated with streaks and daily goals while letting parents and therapists pin priority sounds and monitor accuracy trends locally via SwiftData. This app was created alongside Arjun Prabhakaran and Nyleah Jones.", 
+    date: "June 2026 - present",
+    images: [
+      "/Portfolio/images/projects/continuum/continuum1.avif",
+      "/Portfolio/images/projects/continuum/continuum2.avif",
+      "/Portfolio/images/projects/continuum/continuum3.avif",
+      "/Portfolio/images/projects/continuum/continuum4.avif"
+    ],
+    tags: ["iOS", "Speech Therapy", "Swift", "App"],
+    github: "https://github.com/KahnishgaSolaidurairaj/Continuum",
+    demo: "https://continuum-website-ecc.vercel.app",
+    report: null,
+    features: [
+      "44-Phoneme Practice Hub: Four structured activities per sound: Sandbox (finger tracing), Flash (audio flashcards), Try (video demos), and Test (live pronunciation scoring).",
+      "On-Device Speech Scoring: Real-time pronunciation evaluation using Apple's SpeechAnalyzer to score target phoneme words without requiring network connectivity.",
+      "Home & Habit Loop: Daily warm-ups, streak tracking, and clear goal prompts designed to keep kids engaged between therapy sessions.",
+      "Parent & Therapist Controls: Ability to pin Priority Sounds at the top of the practice hub and view weekly summaries, accuracy trends, practice calendars, and mood logs.",
+      "First-Launch Onboarding Tour: An interactive, skippable walkthrough that separates kid-friendly practice flows from parent-facing analytics."
+    ],
+    technologies: [
+      "IDE: XCode",
+      "Swift",
+      "SwiftUI",
+      "SwiftData",
+      "iOS Simulator",
+      "Apple Speech Analyzer"
+    ],
+    challenges: "Building reliable phoneme-level audio scoring proved difficult with custom CoreML classifiers and cosine-similarity audio vectors due to variations in speaker pitch, pacing, volume, and accent. Early user testing with children also revealed UI clutter and navigation confusion.",
+    learnings: "Pivoted to Apple's SpeechAnalyzer confidence scores paired with phoneme-targeted vocabulary for accurate on-device feedback, and redesigned the UX with an interactive onboarding tour, separated parent/kid menus, and streamlined screens. We ultimately launched Continuum on the App Store and pitching to Apple representatives and industry leaders."
+  },
   { id: "mm",
     title: "Mind Matters",
     description: "A SwiftUI iOS wellness app that helps students build daily habits across mental health, academics, finances, and social life through a growing virtual garden.",
