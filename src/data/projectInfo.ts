@@ -41,6 +41,39 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "mm",
+    title: "Mind Matters",
+    description: "A SwiftUI iOS wellness app that helps students build daily habits across mental health, academics, finances, and social life through a growing virtual garden.",
+    fullDescription: "Mind Matters transforms student self-care into a gentle, visual daily routine. Built in SwiftUI, the app encourages consistency across mental wellness, academics, finances, and social connections. As users complete personalized daily tasks and maintain streaks, their virtual garden evolves—growing weekly plants, reflecting category priorities, and upgrading from a starter shed into a flourishing greenhouse alongside social co-op features and UIC campus support resources. This app was created alongside Amaani Ziauddin, Lavanya Vats, Sneha Sharma, and Ian Aguilar. In the Health Access Lab at UIC Innovation center our team lead was Kimberlee Wilkens.",
+    date: "February - August 2026",
+    images: [
+      "/Portfolio/images/projects/mindMatters/mm1.avif",
+      "/Portfolio/images/projects/mindMatters/mm2.avif", 
+      "/Portfolio/images/projects/mindMatters/mm3.avif", 
+      "/Portfolio/images/projects/mindMatters/mm4.avif", 
+      "/Portfolio/images/projects/mindMatters/mm5.avif"
+    ],
+    tags: ["iOS", "Swift", "SwiftUI", "Mental Health"],
+    github: "https://github.com/KahnishgaSolaidurairaj/MindMatters",
+    demo: "https://youtu.be/myVv8sg0lPE",
+    report: "https://drive.google.com/file/d/1tVICZEasMimDJ0vq9N6LTlQ4AN2x9jiA/view?usp=sharing",
+    features: [
+      "Personalized Daily Tasks: Three daily activities spanning social, academic, financial, and wellness categories.",
+      "Plant of the Week: Weekly plants that advance a growth stage for every consecutive day all tasks are completed.",
+      "Priority Garden: Four core plants (Academic, Financial, Social, Physical) that visually track where users focus their habits.",
+      "Dynamic Greenhouse View: An evolving scene that upgrades from a starter shed to a full greenhouse based on streak milestones and category balance.",
+      "Connections & Co-Op: Relationship check-ins and shared greenhouses for building habits with peers.",
+      "UIC Campus Resources: A centralized hub connecting students to formal support services and on-campus workshops."
+    ],
+    technologies: [
+      "IDE: XCode",
+      "Swift",
+      "Swift UI",
+      "iOS Simulator"
+    ],
+    challenges: "While developing this apps design we faced challenges translating multi-category habit tracking and streak logic into responsive, real-time visual garden states while keeping state synchronized across multiple views.",
+    learnings: "Developing this App helped me practice implementing a clean MVVM architecture using a centralized AppState and SwiftUI's @EnvironmentObject to manage reactive UI updates, navigation, and habit-tracking logic across a collaborative team."
+  },
   { id: "uefnBridge",
     title: "The Bridge",
     description: "A narrative adventure game built in Unreal Editor for Fortnite during the UIC Unreal Fest Game Jam. Won 2nd Place for Gameplay",
