@@ -99,7 +99,7 @@ export const experiences: Experience[] = [
   {
     title: "App Accelarator Developer: Startup Edition",
     employer: "Everyone Can Code Chicgo",
-    date: "June 2026 - Present",
+    date: "June 2026 - August 2026",
     icon: "/Portfolio/images/resume/eccIcon.jpeg",
     responsibilities: [
       "Selected as a Top 12 team out of 56 Chicago wide teams on Competition day",
@@ -238,6 +238,20 @@ export const skillCategories: SkillCategory[] = [
 */
 
 export const certifications: Certification[] = [
+  {
+    id: "quantum",
+    title: "Midwest Quantum Hackathon: Infleqtion Track - First Place",
+    variant: "lightBox2",
+    previewUrl: null,
+    openUrl: null,
+  },
+  {
+    id: "UICAI",
+    title: "Lead and Learn AI",
+    variant: "lightBox",
+    previewUrl: "https://drive.google.com/file/d/1lJDKUdTXQLrx7m9X1ONvW_lpxqS2ujdh/preview",
+    openUrl: "https://drive.google.com/file/d/1lJDKUdTXQLrx7m9X1ONvW_lpxqS2ujdh/view?usp=share_link",
+  },
   {
     id: "AI110-certificate",
     title: "CodePath: Foundations of AI Engineering",
