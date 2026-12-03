@@ -41,6 +41,38 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "hackForAccessibility",
+    title: "Comfort Menu",
+    description: "An accessible web app that translates, filters, and adapts restaurant menus into personalized formats such as audio, large print, or quiet visual cards. Intentionally created for diners with neurodivergent, sensory, or dietary needs.",
+    fullDescription: "This application was built at Hack for Accessibility 2026 in collaboration with Zona Noman, Nour Alsramah, Aye Kyawt Zin, Kali Lacy, and Atulya Prasad. Addiontally with guidance from the NeuroDivergent Social Club, Comfort Menu transforms restaurant menus into accessible formats tailored to individual sensory, dietary, and budget preferences. Users can scan physical menus via Google Gemini, filter dishes by allergens, textures, tastes, and smells, and present their final order to restaurant staff using a clear, bilingual audio-or-visual crew card.",
+    date: "June 2026 - present",
+    images: [
+      "/Portfolio/images/projects/comfortMenu/comfortMenu1.avif",
+      "/Portfolio/images/projects/comfortMenu/comfortMenu2.avif",
+      "/Portfolio/images/projects/comfortMenu/comfortMenu3.avif",
+      "/Portfolio/images/projects/comfortMenu/comfortMenu4.avif"
+    ],
+    tags: ["Gemini API", "Accesibility", "Web"],
+    github: "https://github.com/Zona-n/comfort-menu",
+    demo: "https://zona-n.github.io/comfort-menu/",
+    report: "https://drive.google.com/file/d/14GqqLHawrh12ozgMwYeQAzSTk78ojb4d/view?usp=sharing",
+    features: [
+      "Four Adaptive Formats: Switch seamlessly between Listen (text-to-speech with live captions), Large Print, Pictures (step-by-step), and Quiet (silent visual order cards).",
+      "Sensory & Dietary Filtering: Filter menus once by allergens, diet, budget, and specific textures, tastes, or smells to avoid, with plain-English explanations for why dishes do or do not fit.",
+      "AI Menu Scanning & Translation: Photograph any physical menu to extract, translate, and break down each dish's texture, taste, smell, color, and temperature via the Google Gemini API.",
+      "Natural-Language Menu Search: Ask open questions like \"What is soft and under $15?\" to instantly narrow down options without scrolling.",
+      "Two-Way Crew Order Card: Present finished orders in large print or audio in the menu's original language, complete with quick-reply buttons and a text box for staff responses.",
+      "WCAG-Minded Accessibility: Full keyboard navigation, screen-reader semantics, 4.5:1+ contrast ratios, Atkinson Hyperlegible typography, and zero unexpected motion."
+    ],
+    technologies: [
+      "HTML/CSS/JavaScript",
+      "Python (Flask)",
+      "Google Gemini API",
+      "Web Speech API"
+    ],
+    challenges: "Designing an interface that accommodates diverse sensory, cognitive, and low-vision needs simultaneously without visual clutter, while safely bridging a static frontend with a local AI scanning backend.",
+    learnings: "Co-designing directly with neurodivergent community members underscored the importance of sensory metadata (texture, smell, temperature) and non-color-reliant explanations, while building a standalone static fallback ensured core accessibility worked even without a live server."
+  },
   { id: "continuum",
     title: "Continuum",
     description: "A gamified SwiftUI iOS speech therapy app that helps kids practice all 44 English phonemes at home while giving parents clear progress tracking.",
