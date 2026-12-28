@@ -41,6 +41,100 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "cs479Lab3",
+    title: "Smart Capacitive Tattoo",
+    description: "A wearable capacitive touch piano tattoo on the forearm paired with a flex-sensor sustain control and interactive musical interface",
+    fullDescription: "Built for BME/CS 479 alongside Harini Solaidurairaj, Sajal Gupta, and Ihor Bychynskyi, this wearable musical interface uses vinyl and copper tape shaped into a numbered robot-cat layout on the forearm. An MPR121 capacitive touch sensor communicates with a FireBeetle microcontroller over I²C to trigger notes, while a flex sensor acts as a sustain pedal and a companion interface displays matching controls, scales, and tunes.",
+    date: "October 2026",
+    images: [
+      "/Portfolio/images/projects/cs479/cs479lab3Pic1.avif",
+      "/Portfolio/images/projects/cs479/cs479lab3Pic2.avif",
+      "/Portfolio/images/projects/cs479/cs479lab3Pic3.avif",
+      "/Portfolio/images/projects/cs479/cs479lab3Pic4.avif",
+      "/Portfolio/images/projects/cs479/cs479lab3Pic5.avif"
+    ],
+    tags: ["Wearable Technology", "Capacitive Touch", "Hardware"],
+    github: null, /*https://github.com/KahnishgaSolaidurairaj/BME-CS479-Team8-Lab3*/
+    demo: "https://youtu.be/FUsbhYM_NaU",
+    report: "https://drive.google.com/file/d/106ARnR2RcF3OBF5VI4wfgi8TY8PILmQa/view?usp=sharing",
+    features: [
+      "Robot-Cat Capacitive Touch Pads: Numbered copper-tape touch electrodes insulated with vinyl on the forearm that map to musical notes.",
+      "Flex-Sensor Sustain Control: Bending the flex sensor controls a piano sustain-pedal effect.",
+      "Scale & Tune Modes: Defaults to C major with support for switching to G major and following guided tunes.",
+      "Matching Visual & Piano-Key UI: Mirrors the physical layout with on-screen controls and an AI-enhanced piano-key display."
+    ],
+    technologies: [
+      "FireBeetle Microcontroller",
+      "MPR121 Capacitive Touch",
+      "Flex Sensor",
+      "I²C / Serial", 
+      "IDE: Processing and Arduino"
+    ],
+    challenges: "Some challenges we faced was minimizing accidental touches and calibration drift, handling flex-sensor variability across bends and placements, and keeping wiring and the 3D-printed enclosure comfortable on the wrist. Addionally we had to experiment using more vinyl as needed so that we physically don't trigger the connections.",
+    learnings: "This project taught me about isolating touch electrodes and calibrating sensors reduced false triggers, and giving clear AI prompts helped add a piano-key visual view while preserving core behavior."
+  },
+  { id: "cs479Lab2",
+    title: "ECG and Respiration Monitor",
+    description: "A wearable chest-strap biosignal monitor that tracks ECG, heart rate, and breathing with multi-mode feedback and live graphs",
+    fullDescription: "Developed for BME/CS 479 alongside Harini Solaidurairaj, Sajal Gupta, and Ihor Bychynskyi, this chest-strap wearable pairs a SparkFun AD8232 ECG monitor and three snap-on electrodes with a force-sensitive resistor (FSR) voltage divider to measure heart activity and respiration. A FireBeetle 328P board preprocesses signals and streams data to a multi-graph interface supporting Fitness, Stress, Meditation, and Lie Detector modes after a 30-second baseline.",
+    date: "October 2026",
+    images: [
+      "/Portfolio/images/projects/cs479/cs479lab2Pic1.avif",
+      "/Portfolio/images/projects/cs479/cs479lab2Pic2.avif",
+      "/Portfolio/images/projects/cs479/cs479lab2Pic3.avif",
+      "/Portfolio/images/projects/cs479/cs479lab2Pic4.avif",
+      "/Portfolio/images/projects/cs479/cs479lab2Pic5.avif"
+    ],
+    tags: ["Wearable Technology", "Biosignals", "ECG & Respiration"],
+    github: null, /*https://github.com/KahnishgaSolaidurairaj/BME-CS479-Team8-Lab2 */
+    demo: "https://youtu.be/xHOjHxFlmZ4",
+    report: "https://drive.google.com/file/d/1FWPzWn0CIrHz7wMabzTPI4_aKAb_WivD/view?usp=sharing",
+    features: [
+      "Dual ECG & Breathing Sensing: Combines an AD8232 ECG circuit and three-electrode placement with a chest-mounted FSR breathing sensor.",
+      "Multi-Mode Monitoring: Switch via keyboard between Fitness, Stress Monitoring, Meditation, and Lie Detector modes with a 30-second baseline.",
+      "Breathing Ratio Feedback: Tracks inhalation and exhalation durations and flags missed breathing-ratio targets in Meditation mode.",
+      "Three-Graph & Stat Dashboard: Displays live ECG, cardio-zone heart rate, and respiration curves alongside key session metrics."
+    ],
+    technologies: [
+      "FireBeetle Board-328P",
+      "SparkFun AD8232",
+      "Force-Sensitive Resistor (FSR)",
+      "IDE: Processing and Arduino"
+    ],
+    challenges: "A challenge we faced was fixing connection issues from messy soldering, managing signal noise from movement and electrode contact, and prompting AI carefully so UI improvements did not drop required features.",
+    learnings: "Something I learned was the importance of clean circuit connections and moving-average smoothing helped stabilize noisy analog readings, while specific prompts kept AI visual upgrades aligned with functional requirements."
+  },
+  { id: "cs479Lab1",
+    title: "Photoplethysmography Fitness Wristband",
+    description: "A wearable PPG monitor that tracks heart rate, blood oxygen, and cardio zones during exercise with signal filtering and live feedback",
+    fullDescription: "Created for BME/CS 479 alongside Harini Solaidurairaj, Sajal Gupta, and Ihor Bychynskyi, this wearable uses a FireBeetle Board-328P with BLE 4.1, a SparkFun Pulse Oximeter and Heart Rate Monitor (MAX30101 and MAX32664), and a buzzer across iterative wristband and upper-arm prototypes. Readings are filtered for finger placement and confidence, smoothed with a moving average, and displayed in a real-time cardio-zone interface.",
+    date: "September 2026",
+    images: [
+      "/Portfolio/images/projects/cs479/cs479lab1Pic1.avif",
+      "/Portfolio/images/projects/cs479/cs479lab1Pic2.avif",
+      "/Portfolio/images/projects/cs479/cs479lab1Pic3.avif",
+      "/Portfolio/images/projects/cs479/cs479lab1Pic4.avif"
+    ],
+    tags: ["Wearable Technology", "PPG Sensing", "Fitness"],
+    github: null,
+    demo: "https://youtu.be/Kl1u6NNkttA",
+    report: "https://drive.google.com/file/d/1FGPcUdHjT4_XQZbfANH7jjYKkUzQGbUs/view?usp=sharing",
+    features: [
+      "Continuous HR & SpO2 Tracking: Measures heart rate, blood oxygen, confidence, average heart rate, activity duration, and status.",
+      "Cardio Zone Visualization: Plots heart rate over time on a scrolling graph with color-coded cardio zones and time-in-zone summaries.",
+      "Signal Quality Filtering: Filters out low-confidence or poor-contact readings and applies an eight-sample (~2-second) moving average.",
+      "Iterative Wearable Form Factors: Explored both a wrist-mounted housing with a finger clasp and a compact upper-arm band with a 3D-printed sensor holder."
+    ],
+    technologies: [
+      "FireBeetle Board-328P (BLE 4.1)",
+      "SparkFun Pulse Oximeter (MAX30101 / MAX32664)",
+      "Piezo Buzzer",
+      "3D Printing", 
+      "IDE: Processing and Arduino"
+    ],
+    challenges: "Some challenges we faced was reducing motion artifacts from sensor-to-skin movement. Since this wearable was worn mainly under the users shirt it had to be durable and securely connected. We also saw how confidence filtering could drop data and moving averages could slightly lag sudden heart-rate shifts.",
+    learnings: "This project taught me that testing enclosure placements improved comfort and contact stability, and moving-average smoothing improved readability while highlighting the value of adaptive filtering for faster response."
+  },
   { id: "hackForAccessibility",
     title: "Comfort Menu",
     description: "An accessible web app that translates, filters, and adapts restaurant menus into personalized formats such as audio, large print, or quiet visual cards. Intentionally created for diners with neurodivergent, sensory, or dietary needs.",
