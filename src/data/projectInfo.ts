@@ -41,6 +41,70 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "cs479FinalProj",
+    title: "Muscle Pain and Recovery Tracker",
+    description: "Dual-joint wearable rehabilitation system tracking muscle force, joint angle, movement pace, pain taps, and heart rate over BLE",
+    fullDescription: "Wearable rehabilitation system designed with knee and elbow prototypes using FireBeetle 328P (BLE 4.1) boards, three FSRs (two for muscle pressure and one for pain reporting), a flex sensor, an MPU-6050 IMU, a SparkFun PPG heart-rate sensor, and a four-LED pain bar graph. Data streams at 20 Hz over BLE to a desktop dashboard featuring a live limb model, pain-angle markers, rep and pace tracking, muscle force graphs, heart rate monitoring, and set summaries. This project was built for BME/CS 479 alongside Harini Solaidurairaj, Sajal Gupta, and Ihor Bychynskyi.",
+    date: "November 2026",
+    images: [
+      "/Portfolio/images/projects/cs479/finalPic1.avif",
+      "/Portfolio/images/projects/cs479/finalPic2.avif",
+      "/Portfolio/images/projects/cs479/finalPic3.avif",
+      "/Portfolio/images/projects/cs479/finalPic4.avif",
+      "/Portfolio/images/projects/cs479/finalPic5.avif"
+    ],
+    tags: ["Wearables", "BLE", "Rehabilitation"],
+    github: null, /*https://github.com/KahnishgaSolaidurairaj/BME-CS479-Team8-FinalProject*/
+    demo: "https://youtu.be/BmZ6er4fIPk",
+    report: "https://drive.google.com/file/d/1ckdb4cD1NkXt3cPDzAHZszGUclwes43X/view?usp=sharing",
+    features: [
+      "Real-time desktop dashboard ('Rehab aide') supporting seated knee extensions and elbow bicep curls",
+      "Pain-tap FSR that pairs squeeze intensity with the exact joint angle and highlights it on the UI and 4-LED bar graph",
+      "Automated rep counting, 3 to 5 second rep pace coaching, muscle force tracking, and live PPG heart-rate display",
+      "3 second median baseline calibration with outlier, acceleration, and PPG confidence filtering"
+    ],
+    technologies: [
+      "IDE: Arduino and Processing",
+      "FireBeetle 328P (BLE 4.1)",
+      "FSRs & Flex Sensor",
+      "MPU-6050 IMU",
+      "SparkFun PPG Sensor",
+      "I2C & BLE Serial"
+    ],
+    challenges: "Some challenges this project presented was that whole-limb tilt affected accelerometer angle estimates, flex bending range differed sharply between knee and elbow, PPG signals dropped during movement, and sensor noise or calibration twitches risked false triggers.",
+    learnings: "This project taught me that using median calibration over the mean resists baseline shifts from brief twitches, dedicated joint scaling prevents under-estimated angles, and testing with simulated serial streams helps validate dashboard logic before full hardware wear."
+  },
+  { id: "cs479Lab4",
+    title: "Motion and Gait Analysis",
+    description: "Smart shoe insole and ankle-mounted sensor unit for foot pressure mapping, step counting, and gait classification",
+    fullDescription: "Smart insole and wearable sensor system built with four FSRs in a custom-traced cardboard insole, four LEDs, an MPU-6050 accelerometer, a protoboard, a rechargeable battery, and two FireBeetle boards communicating over Bluetooth. A desktop dashboard displays individual FSR pressure graphs, a left-foot pressure heatmap, movement status, and classification across five gait profiles. This project was built for BME/CS 479 alongside Harini Solaidurairaj, Sajal Gupta, and Ihor Bychynskyi. ",
+    date: "November 2026",
+    images: [
+      "/Portfolio/images/projects/cs479/lab4pic1.avif",
+      "/Portfolio/images/projects/cs479/lab4pic2.avif",
+      "/Portfolio/images/projects/cs479/lab4pic3.avif"
+    ],
+    tags: ["Smart Insole", "Gait Analysis", "BLE"],
+    github: null, /*https://github.com/KahnishgaSolaidurairaj/BME-CS479-Team8-Lab4*/
+    demo: "https://youtu.be/eFwCncpXwsU",
+    report: "https://drive.google.com/file/d/1V-IF7PxqksNDajmIzikmNRhfjuAJtoG4/view?usp=sharing",
+    features: [
+      "Custom shoe insole with four FSR pressure sensors and four corresponding LEDs paired with a 3D-printed ankle enclosure",
+      "Real-time dashboard with per-FSR time series graphs, left-foot pressure heatmap, step count, and activity duration",
+      "Gait analysis across five walking profiles: normal gait, in-toeing, out-toeing, tiptoeing, and heel-walking",
+      "Step detection across all four FSRs and movement/stillness detection using a 0.5 s accelerometer magnitude window"
+    ],
+    technologies: [
+      "IDE: Arduino and Processing",
+      "FireBeetle Boards & BLE",
+      "4x FSRs (3.3 kΩ Dividers)",
+      "MPU-6050 Accelerometer",
+      "4x LEDs & Protoboard",
+      "3D-Printed Enclosure"
+    ],
+    challenges: "This projects challenges included wiring all FSRs, resistors, LEDs, and board connections cleanly while maintaining dependable Bluetooth communication and fitting the insole inside a shoe with an ankle-mounted enclosure.",
+    learnings: "This project taught us about discarding out-of-range readings and establishing a 3 second baseline supports consistent step thresholds, while future iterations can improve comfort and gait resolution using flexible insole materials, more sensors, and more compact hardware."
+  },
   { id: "cs479Lab3",
     title: "Smart Capacitive Tattoo",
     description: "A wearable capacitive touch piano tattoo on the forearm paired with a flex-sensor sustain control and interactive musical interface",
