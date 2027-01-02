@@ -41,6 +41,40 @@ export interface Project {
 */
 
 export const projects: Project[] = [
+  { id: "midWQuantum",
+    title: "Quantum Error Correcter",
+    description: "A machine learning-assisted quantum error correction decoder to improve the speed and accuracy of decoding the Gross code",
+    fullDescription: "This project was created during the MidQWest 2026 Hackathon as part of Infleqtion's Challenge 1: ML-Assisted Quantum Error Correction. We explored ways to improve decoding performance for the [[144,12,12]] Gross quantum error-correcting code. We developed loss-aware decoding techniques that leverage hardware-detected atom loss, machine learning-based routing to selectively use more computationally expensive decoders, and GPU acceleration to improve decoding efficiency. Our experiments demonstrated up to 4.8x fewer logical errors using loss information and approximately 10x faster decoding with GPU acceleration, while maintaining comparable accuracy. This project was created alongside Sena Ozcan, Gonzalo Hartstein, Sean Guirola, Lena Rotteveel and we won 1st place in the Infleqtion track.",
+    date: "November 21-22, 2026",
+    images: [
+      "/Portfolio/images/projects/midWQuantum/midWQuant1.avif",
+      "/Portfolio/images/projects/midWQuantum/midWQuant2.avif",
+      "/Portfolio/images/projects/midWQuantum/midWQuant3.avif",
+      "/Portfolio/images/projects/midWQuantum/midWQuant4.avif"
+    ],
+    tags: ["Quantum Computing", "Machine Learning", "Python", "Hackathon"],
+    github: "https://github.com/Gonzahart/MidQWest_2026",
+    demo: null,
+    report: "https://drive.google.com/file/d/133ELVbpIsWwH0RW3ikG6ayWugpCC6gUU/view?usp=sharing",
+    features: [
+      "Loss-aware decoding: Integrated hardware-detected atom loss flags into decoder probability priors, reducing logical errors by up to 4.8x",
+      "Machine learning-based routing: Developed a gradient-boosted model to identify difficult decoding cases and selectively escalate them to a more accurate decoder",
+      "Truth-table router: Created a lightweight six-bit lookup table with 64 possible decisions to determine when additional decoding is necessary",
+      "GPU acceleration: Implemented GPU-based relay-BP-5 decoding using NVIDIA CUDA-Q QEC on an RTX 3060, achieving approximately 10x faster decoding",
+      "Performance benchmarking: Compared decoder accuracy, logical error rates, and execution times across multiple physical error rates and atom-loss conditions"
+    ],
+    technologies: [
+      "Python", 
+      "scikit-learn", 
+      "IDE: VSCode",
+      "Quantum Simulation: Stim",
+      "GPU Computing: NVIDIA CUDA-Q QEC",
+      "GPU: NVIDIA RTX 3060",
+      "Decoder: relay-BP and BP-OSD"
+    ],
+    challenges: "One of the biggest challenges was balancing decoding accuracy with computational efficiency. More accurate decoders required significantly more processing time, making it important to identify which decoding cases actually needed additional computation. We also had to ensure our machine learning approach generalized to previously unseen data. To address this, we conducted controlled experiments using fresh datasets, fixed our routing rules before testing, and compared our results against random selection and simpler baseline approaches.",
+    learnings: "This project strengthened my understanding of quantum error correction, machine learning, and performance optimization. I gained experience working with quantum simulation tools, developing machine learning-based decision systems, and leveraging GPU acceleration. I also learned the importance of designing controlled experiments, evaluating models on unseen data, and making engineering trade-offs between accuracy, speed, and computational resources."
+  },
   { id: "cs479FinalProj",
     title: "Muscle Pain and Recovery Tracker",
     description: "Dual-joint wearable rehabilitation system tracking muscle force, joint angle, movement pace, pain taps, and heart rate over BLE",
